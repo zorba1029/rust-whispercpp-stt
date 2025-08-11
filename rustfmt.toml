@@ -1,0 +1,28 @@
+# Rust 2024 Edition 포맷팅 설정
+edition = "2024"
+
+# 기본 설정
+max_width = 100
+hard_tabs = false
+tab_spaces = 4
+
+# 2024 Edition 스타일
+use_small_heuristics = "Default"
+imports_granularity = "Crate"
+group_imports = "StdExternalCrate"
+wrap_comments = true
+format_code_in_doc_comments = true
+
+# 함수 및 구조체 포맷팅
+fn_args_layout = "Tall"
+brace_style = "SameLineWhere"
+control_brace_style = "AlwaysSameLine"
+
+# 기타 설정
+trailing_comma = "Vertical"
+match_arm_trailing_comma = true
+use_field_init_shorthand = true
+force_explicit_abi = true
+condense_wildcard_suffixes = true
+color = "Auto"
+unstable_features = false
