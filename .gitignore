@@ -8,10 +8,7 @@ Cargo.lock
 # 테스트 결과 파일
 audios/
 
-modles/ggml-base.bin
-modles/ggml-medium.bin
-modles/ggml-small.bin
-modles/ggml-tiny.bin
+models/ggml-*.bin
 
 # IDE 설정 파일
 .idea/
